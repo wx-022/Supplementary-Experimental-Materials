@@ -1,0 +1,6 @@
+Dynamic[[:space:]]Construction.zip filter=lfs diff=lfs merge=lfs -text
+Intelligent[[:space:]]QA[[:space:]]results.zip filter=lfs diff=lfs merge=lfs -text
+Results[[:space:]]of[[:space:]]scores[[:space:]]for[[:space:]]different[[:space:]]KG[[:space:]]representation[[:space:]]abilities.zip filter=lfs diff=lfs merge=lfs -text
+Zhengzhou[[:space:]]720[[:space:]]Rainstorm[[:space:]]Event[[:space:]]and[[:space:]]Luoyang[[:space:]]Tailings[[:space:]]Leakage[[:space:]]Event.zip filter=lfs diff=lfs merge=lfs -text
+Zhengzhou[[:space:]]Taxi[[:space:]]Daily[[:space:]]Trajectory.zip filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
